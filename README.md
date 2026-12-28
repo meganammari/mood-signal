@@ -24,7 +24,7 @@ The assembly photographs document the transition from [early loose wiring](media
 
 The [trial perfboard cut map](media/trial-perfboard-cut-map.webp) is an approximate layout, not a verified cutting or wiring template. Dry-fit components before soldering.
 
-The [slicer screenshot](media/slicer-reference.webp) records one setup: Anycubic Kobra S1, 0.4 mm nozzle, PLA, 0.28 mm layer-height preset, automatic tree supports with a 40° threshold and build-plate-only supports. Settings are a historical reference, not a universal print profile. Final printable enclosure files are pending confirmation.
+The [slicer screenshot](media/slicer-reference.webp) records one setup: Anycubic Kobra S1, 0.4 mm nozzle, PLA, 0.28 mm layer-height preset, automatic tree supports with a 40° threshold and build-plate-only supports. Settings are a historical reference, not a universal print profile. Printable combined and separated enclosure STL files are in [`fabrication/`](fabrication/).
 
 ## Hardware
 
@@ -65,6 +65,19 @@ The sketch initializes hardware SPI, displays one of the expressions, and uses t
 
 ## Status
 
-Original V2.1 student-edition firmware recovered from the project archive, unchanged. This draft has not been freshly compiled or tested on hardware. Commercial instructional materials and identifiable student photographs are not included. Final fabrication files, complete assembly instructions and demonstration media remain to be added.
+Original V2.1 student-edition firmware recovered from the project archive, unchanged. This draft has not been freshly compiled or tested on hardware. Commercial instructional materials and identifiable student photographs are not included. Fabrication files and assembly documentation are included; demonstration media is deferred.
 
 [meganammari.com](https://meganammari.com)
+
+
+## Build documentation
+
+- [Bill of materials](hardware/bill-of-materials.md)
+- [Electronics and wiring](hardware/electronics.md)
+- [Assembly guide](docs/assembly.md)
+- [Fabrication files and inspection notes](fabrication/README.md)
+- [Development log](docs/development-log.md)
+
+## Licensing
+
+Selective licensing applies; see [LICENSE](LICENSE). Original firmware is MIT. Original enclosure design and STL files are CC BY-NC 4.0. Original technical documentation is CC BY 4.0. Photography, branding, commercial teaching materials and curriculum are all rights reserved. For commercial or institutional use beyond these licences, contact Megan Ammari via [meganammari.com](https://meganammari.com).

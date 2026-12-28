@@ -1,0 +1,29 @@
+# Licensing and rights
+
+Copyright © 2026 Megan Ammari, except where third-party rights apply.
+
+This repository uses selective licensing. No blanket licence applies to every file.
+
+## Firmware: MIT
+
+Original firmware in `firmware/` is licensed under the MIT License. Full text: `licenses/MIT.txt`.
+
+## Enclosure design and STL files: CC BY-NC 4.0
+
+Original enclosure design and STL files in `fabrication/` are licensed under Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0). Legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+
+## Technical documentation: CC BY 4.0
+
+Original technical documentation in `README.md`, `hardware/`, `docs/` and `fabrication/README.md` is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0), where Megan Ammari holds the necessary rights. Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+## All rights reserved
+
+Photography, branding, project identity, commercial teaching materials and complete curriculum are all rights reserved unless explicitly stated otherwise. They are not licensed under MIT, CC BY or CC BY-NC by inclusion in this repository.
+
+## Commercial and institutional use
+
+For commercial, institutional, commissioned teaching or curriculum use beyond the licences above, contact Megan Ammari via https://meganammari.com.
+
+## Third-party material
+
+Third-party components, libraries, names and trademarks remain subject to their owners' rights and licence terms. Adafruit GFX and Adafruit GC9A01A are external dependencies and are not relicensed here.
